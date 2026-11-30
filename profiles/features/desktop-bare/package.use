@@ -203,3 +203,8 @@ dev-python/pyside uitools
 # required by media-gfx/freecad-1.1.1::gentoo[gui,python_single_target_python3_14]
 # required by =media-gfx/freecad-1.1.1 (argument)
 media-gfx/imagemagick tiff
+
+# required by net-fs/samba-4.24.4::gentoo
+# required by @selected
+# required by @world (argument)
+net-libs/ngtcp2 gnutls
