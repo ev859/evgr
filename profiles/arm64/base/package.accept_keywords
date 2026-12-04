@@ -120,7 +120,7 @@ app-benchmarks/stress ~arm64
 
 gui-apps/wev **
 
-<=games-action/prismlauncher-10.0.0 ~arm64
+games-action/prismlauncher ~arm64
 dev-cpp/tomlplusplus ~arm64
 dev-cpp/gulrak-filesystem ~arm64
 
