@@ -15,3 +15,4 @@ net-misc/moonlight ~amd64
 
 sys-boot/woeusb-ng ~amd64
 
+sci-ml/ollama ~amd64
