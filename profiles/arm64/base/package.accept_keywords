@@ -177,7 +177,7 @@ sci-libs/vtk ~arm64
 # required by =media-gfx/freecad-1.1.1 (argument)
 dev-python/pivy **
 # required by =media-gfx/freecad-1.1.1 (argument)
-=media-gfx/freecad-1.1.1 **
+=media-gfx/freecad-1.1.3 **
 # required by media-gfx/freecad-1.1.1::gentoo[gui]
 # required by =media-gfx/freecad-1.1.1 (argument)
 media-libs/coin ~arm64
