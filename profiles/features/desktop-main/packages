@@ -149,3 +149,10 @@
 
 *virtual/old-minecraft-openjdk-bin
 *virtual/orca-slicer-deps
+
+*games-util/lgogdownloader
+*net-analyzer/tcpdump
+*net-fs/cifs-utils
+*net-fs/samba
+*sci-ml/llama-cpp
+*sci-ml/ollama

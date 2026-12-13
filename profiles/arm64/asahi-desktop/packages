@@ -69,3 +69,5 @@
 *app-emulation/muvm
 *app-emulation/FEX
 *app-emulation/fex-rootfs-gentoo
+
+*net-wireless/iwd
