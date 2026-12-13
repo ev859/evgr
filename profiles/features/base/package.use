@@ -97,8 +97,8 @@ virtual/rust profiler
 # required by lxd (argument)
 >=sys-libs/libcap-2.69 static-libs
 
-
+# app-emulation/diskimage-builder need sys-fs/squashfs-tools[lzma] to build ubuntu images
 # required by app-emulation/FEX-2605::asahi[thunks]
-sys-fs/squashfs-tools zstd
+sys-fs/squashfs-tools zstd lzma
 
 app-admin/eclean-kernel zstd
