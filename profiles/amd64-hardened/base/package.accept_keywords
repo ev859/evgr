@@ -15,4 +15,6 @@ net-misc/moonlight ~amd64
 
 sys-boot/woeusb-ng ~amd64
 
+# required by sci-ml/ollama (argument)
+sci-ml/ggml ~amd64
 sci-ml/ollama ~amd64
