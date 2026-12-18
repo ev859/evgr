@@ -52,7 +52,7 @@ app-emulation/qemu			gtk
 app-crypt/pinentry			gtk qt6
 
 gui-libs/gtk				cups
-dev-qt/qtbase				cups gtk libproxy
+dev-qt/qtbase				gtk libproxy
 media-sound/mpg123-base		sdl
 
 media-gfx/gimp				-jpeg2k jpegxl mng
