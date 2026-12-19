@@ -2,7 +2,7 @@
 # required by net-misc/nextcloud-client-3.8.2-r1::gentoo
 # required by @system
 # required by @world (argument)
->=dev-libs/qtkeychain-0.14.1-r1 qt5 qt6
+dev-libs/qtkeychain qt6
 
 
 
@@ -52,7 +52,6 @@ app-emulation/qemu			gtk
 app-crypt/pinentry			gtk qt6
 
 gui-libs/gtk				cups
-dev-qt/qtbase				gtk libproxy dbus
 media-sound/mpg123-base		sdl
 
 media-gfx/gimp				-jpeg2k jpegxl mng
@@ -72,7 +71,8 @@ dev-libs/libjcat				gpg pkcs7
 dev-libs/libpcre2				pcre32
 dev-libs/xmlsec					nss
 dev-python/PyQt5				widgets gui multimedia declarative network printsupport sql webchannel dbus
-dev-qt/qtmultimedia				widgets vaapi -gstreamer
+dev-qt/qtbase					dbus gtk libproxy
+dev-qt/qtmultimedia				dbus widgets vaapi -gstreamer
 dev-qt/qtwebsockets				qml
 dev-qt/qtwebchannel				qml
 dev-qt/qtwebengine				widgets
