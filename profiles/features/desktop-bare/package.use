@@ -159,7 +159,6 @@ sys-apps/dtc python
 # required by @world (argument)
 >=dev-lang/rust-1.92.0_p1-r1 rustfmt
 
-dev-qt/qtbase dbus
 dev-qt/qttools qml
 kde-frameworks/kguiaddons dbus
 
